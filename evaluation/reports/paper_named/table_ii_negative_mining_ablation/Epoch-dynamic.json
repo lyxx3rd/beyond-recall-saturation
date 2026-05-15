@@ -1,0 +1,68 @@
+{
+  "run_name": "1C_epoch_dynamic_round1_external_best_0p6b",
+  "reranker_model": "Qwen_Reranker_Ablation_1C_Round1_ExternalBest_0p6B",
+  "enable_lora": false,
+  "lora_path": "",
+  "settings": {
+    "rag_url": "LOCAL_RAG_SERVICE",
+    "top_k_embedding": 300,
+    "top_k_rerank": 30,
+    "metric_ks": [
+      10,
+      20,
+      30
+    ],
+    "max_query_chars": 384,
+    "max_doc_chars": 1280,
+    "score_batch_size": 128,
+    "max_model_len": 1536,
+    "gpu_memory_utilization": 0.8,
+    "instruction": "Given a legal status search query, retrieve relevant passages that answer the query.",
+    "shard_id": null,
+    "num_shards": 4
+  },
+  "datasets": {
+    "CSAID": {
+      "num_samples": 118,
+      "embedding_recall_miss": 0,
+      "embedding_recall_miss_rate": 0.0,
+      "metrics": {
+        "MRR": 0.7780677386162654,
+        "NDCG": 0.5446567992983588,
+        "Recall@10": 0.42107663163246417,
+        "Recall@20": 0.5502496866155889,
+        "Recall@30": 0.621028717875677
+      }
+    },
+    "EVAL": {
+      "num_samples": 523,
+      "embedding_recall_miss": 7,
+      "embedding_recall_miss_rate": 0.01338432122370937,
+      "metrics": {
+        "MRR": 0.7010411482131541,
+        "NDCG": 0.7145776535596882,
+        "Recall@10": 0.7825569268207893,
+        "Recall@20": 0.8557216524711745,
+        "Recall@30": 0.8818210788574077
+      }
+    },
+    "STARD": {
+      "num_samples": 309,
+      "embedding_recall_miss": 6,
+      "embedding_recall_miss_rate": 0.019417475728155338,
+      "metrics": {
+        "MRR": 0.6172403770338284,
+        "NDCG": 0.6110543087711455,
+        "Recall@10": 0.6887411472257399,
+        "Recall@20": 0.754577646451855,
+        "Recall@30": 0.7894751653299564
+      }
+    }
+  },
+  "shards": [
+    "Full_Rerun_3A_3B/ablation_1abcd_0p6b/reports/standard_eval/shards/1C_epoch_dynamic_round1_external_best_0p6b.shard0-of-4.json",
+    "Full_Rerun_3A_3B/ablation_1abcd_0p6b/reports/standard_eval/shards/1C_epoch_dynamic_round1_external_best_0p6b.shard1-of-4.json",
+    "Full_Rerun_3A_3B/ablation_1abcd_0p6b/reports/standard_eval/shards/1C_epoch_dynamic_round1_external_best_0p6b.shard2-of-4.json",
+    "Full_Rerun_3A_3B/ablation_1abcd_0p6b/reports/standard_eval/shards/1C_epoch_dynamic_round1_external_best_0p6b.shard3-of-4.json"
+  ]
+}

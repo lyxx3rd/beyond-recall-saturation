@@ -1,0 +1,91 @@
+{
+  "stage": "stage1_embedding",
+  "negative_policy": "embedding_rank_buckets_hard_1_50_medium_51_150_easy_151_300_ratio_5_3_2",
+  "train": {
+    "split": "train",
+    "input_jsonl": "Full_Rerun_3A_3B/data/splits/train_positive_95.jsonl",
+    "output_jsonl": "Full_Rerun_3A_3B/data/mined/stage1/train_stage1_embedding_mined.jsonl",
+    "rag_url": "LOCAL_RAG_SERVICE",
+    "top_k_embedding": 300,
+    "instruction": "Given a legal status search query, retrieve relevant passages that answer the query.",
+    "seed": 42,
+    "num_rows": 9932,
+    "num_written": 9932,
+    "num_no_negatives": 0,
+    "num_insufficient_negatives": 0,
+    "embedding_recall_miss": 151,
+    "total_positive": 18922,
+    "total_negative": 66720,
+    "bucket_counts": {
+      "hard": 33360,
+      "medium": 20945,
+      "easy": 12415
+    },
+    "dataset_counts": {
+      "CSAID": 8753,
+      "STARD": 1179
+    },
+    "dataset_bucket_counts": {
+      "CSAID": {
+        "hard": 29497,
+        "medium": 18463,
+        "easy": 11034
+      },
+      "STARD": {
+        "hard": 3863,
+        "medium": 2482,
+        "easy": 1381
+      }
+    },
+    "dataset_recall_miss": {
+      "CSAID": 118,
+      "STARD": 33
+    },
+    "elapsed_seconds": 605.1034868420102,
+    "avg_positive_per_row": 1.905155054369714,
+    "avg_negative_per_row": 6.717680225533629
+  },
+  "eval": {
+    "split": "eval",
+    "input_jsonl": "Full_Rerun_3A_3B/data/splits/eval_positive_05.jsonl",
+    "output_jsonl": "Full_Rerun_3A_3B/data/mined/stage1/eval_stage1_embedding_mined.jsonl",
+    "rag_url": "LOCAL_RAG_SERVICE",
+    "top_k_embedding": 300,
+    "instruction": "Given a legal status search query, retrieve relevant passages that answer the query.",
+    "seed": 43,
+    "num_rows": 523,
+    "num_written": 523,
+    "num_no_negatives": 0,
+    "num_insufficient_negatives": 0,
+    "embedding_recall_miss": 7,
+    "total_positive": 960,
+    "total_negative": 3464,
+    "bucket_counts": {
+      "hard": 1732,
+      "medium": 1097,
+      "easy": 635
+    },
+    "dataset_counts": {
+      "CSAID": 468,
+      "STARD": 55
+    },
+    "dataset_bucket_counts": {
+      "CSAID": {
+        "hard": 1552,
+        "medium": 981,
+        "easy": 571
+      },
+      "STARD": {
+        "hard": 180,
+        "medium": 116,
+        "easy": 64
+      }
+    },
+    "dataset_recall_miss": {
+      "CSAID": 7
+    },
+    "elapsed_seconds": 31.861267291009426,
+    "avg_positive_per_row": 1.8355640535372848,
+    "avg_negative_per_row": 6.623326959847036
+  }
+}

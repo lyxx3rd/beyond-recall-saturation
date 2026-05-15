@@ -1,0 +1,37 @@
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Logs and process files
+*.log
+*.out
+*.err
+*.pid
+
+# Model/checkpoint artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoint-*/
+checkpoint-step-*/
+adapter_model*
+optimizer.pt
+scheduler.pt
+rng_state*.pth
+
+# Data/cache artifacts
+*.jsonl
+*.arrow
+*.parquet
+cache/
+caches/
+runs/
+output/
+outputs/
+
+# Private local config
+.env
+.env.*
+config.local.json

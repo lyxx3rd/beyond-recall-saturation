@@ -1,0 +1,34 @@
+{
+  "num_raw_rows": 1349,
+  "num_clean_queries": 410,
+  "num_embedding_records": 410,
+  "num_ab_records": 410,
+  "settings": {
+    "query_csv": "RESTRICTED_USER_QUERY_CSV",
+    "query_col": "RESTRICTED_QUERY_COLUMN",
+    "output_dir": "RESTRICTED_AB_OUTPUT_DIR",
+    "rag_url": "LOCAL_RAG_SERVICE",
+    "dataset_name": "CSAID",
+    "base_4b_model": "Qwen3-Reranker-4B",
+    "stage2_4b_model": "Qwen_Reranker_4B_Stage2_Reranker_Mined",
+    "top_k_embedding": 100,
+    "top_k_rerank": 5,
+    "min_query_len": 4,
+    "max_doc_chars": 1280,
+    "score_batch_size": 128,
+    "max_model_len": 1536,
+    "generation_token_buffer": 8,
+    "tensor_parallel_size": 1,
+    "gpu_memory_utilization": 0.8,
+    "instruction": "Given a legal status search query, retrieve relevant passages that answer the query.",
+    "seed": 20260507,
+    "force": false
+  },
+  "outputs": {
+    "clean_queries": "RESTRICTED_CLEAN_QUERY_FILE",
+    "embedding_records": "RESTRICTED_AB_EMBEDDING_RESULTS",
+    "base_4b_rerank": "RESTRICTED_AB_BASE_RERANK_RESULTS",
+    "stage2_4b_rerank": "RESTRICTED_AB_STAGE2_RERANK_RESULTS",
+    "ab_records": "RESTRICTED_AB_PAIR_FILE"
+  }
+}

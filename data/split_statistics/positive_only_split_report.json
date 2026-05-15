@@ -1,0 +1,29 @@
+{
+  "input_jsonl": "Full_Rerun_3A_3B/data/stage2_positive_only.jsonl",
+  "train_output": "Full_Rerun_3A_3B/data/splits/train_positive_95.jsonl",
+  "eval_output": "Full_Rerun_3A_3B/data/splits/eval_positive_05.jsonl",
+  "train_ratio": 0.95,
+  "seed": 42,
+  "num_total": 10455,
+  "num_train": 9932,
+  "num_eval": 523,
+  "source_counts_total": {
+    "CSAID_CCC": 1256,
+    "CSAID_part4": 7965,
+    "STARD_lecoqa": 1234
+  },
+  "source_counts_train": {
+    "CSAID_CCC": 1195,
+    "CSAID_part4": 7558,
+    "STARD_lecoqa": 1179
+  },
+  "source_counts_eval": {
+    "CSAID_CCC": 61,
+    "CSAID_part4": 407,
+    "STARD_lecoqa": 55
+  },
+  "test_refs": {
+    "CSAID": "Full_Rerun_3A_3B/data/test_refs/CSAID_test.json",
+    "STARD": "Full_Rerun_3A_3B/data/test_refs/STARD_test.json"
+  }
+}

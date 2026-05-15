@@ -1,0 +1,39 @@
+{
+  "experiment_id": "1C",
+  "name": "epoch_dynamic_negatives",
+  "description": "0.6B single-strategy ablation using Stage3-A style round/epoch-level offline hard-negative mining from the original Qwen3-Reranker-0.6B base.",
+  "base_model": "Qwen3-Reranker-0.6B",
+  "initial_lora_checkpoint": "",
+  "train_split": "Full_Rerun_3A_3B/data/splits/train_positive_95.jsonl",
+  "dev_split": "Full_Rerun_3A_3B/data/splits/eval_positive_05.jsonl",
+  "run_dir": "Full_Rerun_3A_3B/ablation_1abcd_0p6b/runs/1C_epoch_dynamic_negatives_0p6b",
+  "settings": {
+    "rounds": 5,
+    "train_epochs_per_round": 1,
+    "top_k_embedding": 300,
+    "top_k_rerank": 10,
+    "target_negatives": 12,
+    "max_query_chars": 384,
+    "max_doc_chars": 1280,
+    "max_model_len": 1536,
+    "generation_token_buffer": 1,
+    "max_positives": 2,
+    "mining_policy_schedule": "0,1,2,2,2",
+    "score_batch_size": 256,
+    "dataset_num_proc": 64,
+    "cache_val_ratio": 0.05,
+    "learning_rate": 1e-05,
+    "min_learning_rate": 5e-07,
+    "per_device_train_batch_size": 2,
+    "per_device_eval_batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "effective_train_batch_size": 64,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj"
+    ]
+  }
+}

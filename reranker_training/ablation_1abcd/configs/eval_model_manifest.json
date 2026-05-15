@@ -1,0 +1,50 @@
+{
+  "base_model": "Qwen3-Reranker-0.6B",
+  "merged_model_root": "Three_stage_sft",
+  "models": [
+    {
+      "name": "1A_embedding_negatives_0p6b",
+      "kind": "direct",
+      "model_path": "Qwen_Reranker_Stage1_v1"
+    },
+    {
+      "name": "1B_base_reranker_negatives_0p6b",
+      "kind": "lora",
+      "adapter_path": "Full_Rerun_3A_3B/ablation_1abcd_0p6b/output/1B_base_reranker_negatives_0p6b/v0-20260429-114754/checkpoint-500",
+      "merged_model_path": "Qwen_Reranker_Ablation_1B_0p6B"
+    },
+    {
+      "name": "1C_epoch_dynamic_negatives_0p6b",
+      "kind": "lora",
+      "adapter_selector": {
+        "type": "max_round_best_metric",
+        "summary_json": "Full_Rerun_3A_3B/ablation_1abcd_0p6b/runs/1C_epoch_dynamic_negatives_0p6b/reports/summary.json"
+      },
+      "merged_model_path": "Qwen_Reranker_Ablation_1C_0p6B"
+    },
+    {
+      "name": "1C_epoch_dynamic_round1_external_best_0p6b",
+      "kind": "lora",
+      "adapter_path": "${REPO_ROOT}/Full_Rerun_3A_3B/ablation_1abcd_0p6b/runs/1C_epoch_dynamic_negatives_0p6b/output/round1/v0-20260429-185045/checkpoint-122",
+      "merged_model_path": "Qwen_Reranker_Ablation_1C_Round1_ExternalBest_0p6B"
+    },
+    {
+      "name": "1D_online_dynamic_negatives_0p6b",
+      "kind": "lora",
+      "adapter_selector": {
+        "type": "max_early_stopping_best_metric",
+        "log_path": "Full_Rerun_3A_3B/ablation_1abcd_0p6b/logs/1D_online_dynamic_negatives_0p6b.log"
+      },
+      "merged_model_path": "Qwen_Reranker_Ablation_1D_0p6B"
+    },
+    {
+      "name": "1D_v2_online_dynamic_schedule_0_1_2_2_2_0p6b",
+      "kind": "lora",
+      "adapter_selector": {
+        "type": "max_early_stopping_best_metric",
+        "log_path": "Full_Rerun_3A_3B/ablation_1abcd_0p6b/logs/1D_v2_online_dynamic_schedule_0_1_2_2_2_0p6b.log"
+      },
+      "merged_model_path": "Qwen_Reranker_Ablation_1D_v2_Schedule_0_1_2_2_2_0p6B"
+    }
+  ]
+}

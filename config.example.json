@@ -1,0 +1,17 @@
+{
+  "models": {
+    "Qwen3-Reranker-4B": "${QWEN3_RERANKER_4B_PATH}",
+    "Qwen3-Reranker-0.6B": "${QWEN3_RERANKER_0P6B_PATH}",
+    "Qwen3-Embedding-4B": "${QWEN3_EMBEDDING_4B_PATH}",
+    "Qwen3-Embedding-0.6B": "${QWEN3_EMBEDDING_0P6B_PATH}",
+    "Qwen_Reranker_Stage1_v1": "${STAGE1_RERANKER_PATH}",
+    "Qwen_Reranker_Stage2_v1": "${STAGE2_RERANKER_PATH}",
+    "Qwen_Reranker_Stage3A_v1": "${STAGE3A_RERANKER_PATH}",
+    "Qwen_Reranker_Stage3B_v1": "${STAGE3B_RERANKER_PATH}",
+    "Qwen_Reranker_4B_Stage1_Embedding": "${STAGE1_4B_RERANKER_PATH}",
+    "Qwen_Reranker_4B_Stage2_Reranker_Mined": "${STAGE2_4B_RERANKER_PATH}"
+  },
+  "service": {
+    "rag_url": "${RAG_URL:-LOCAL_RAG_SERVICE}"
+  }
+}

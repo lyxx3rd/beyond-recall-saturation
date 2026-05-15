@@ -1,0 +1,61 @@
+{
+  "input_files": [
+    "LOCAL_PATH_REDACTED",
+    "LOCAL_PATH_REDACTED",
+    "${REPO_ROOT}/data/lecoqa_train_strict.jsonl"
+  ],
+  "output_jsonl": "Full_Rerun_3A_3B/data/stage2_positive_only.jsonl",
+  "csaid_test_file": "RESTRICTED_DATA_PATH",
+  "stard_test_file": "RESTRICTED_DATA_PATH",
+  "num_csaid_test_queries": 118,
+  "num_stard_test_queries": 309,
+  "num_all_test_queries": 427,
+  "dedupe_query": false,
+  "total_read": 10474,
+  "total_written": 10455,
+  "skipped_empty_query": 2,
+  "skipped_test_leakage": 17,
+  "skipped_empty_positive": 0,
+  "skipped_duplicate_query": 0,
+  "source_stats": {
+    "CSAID_part4": {
+      "read": 7982,
+      "written": 7965,
+      "skipped_test_leakage": 17
+    },
+    "CSAID_CCC": {
+      "read": 1258,
+      "written": 1256,
+      "skipped_empty_query": 2
+    },
+    "STARD_lecoqa": {
+      "read": 1234,
+      "written": 1234
+    }
+  },
+  "positive_count_histogram": {
+    "1": 5303,
+    "3": 1864,
+    "2": 2557,
+    "5": 178,
+    "4": 330,
+    "13": 1,
+    "6": 90,
+    "7": 50,
+    "8": 38,
+    "19": 1,
+    "9": 16,
+    "11": 11,
+    "14": 1,
+    "10": 11,
+    "12": 4
+  },
+  "duplicate_query_histogram": {
+    "1": 10270,
+    "2": 102
+  },
+  "num_unique_queries_read": 10372,
+  "num_duplicate_queries_read": 102,
+  "test_leakage_sample_status": "REDACTED_NOT_RELEASED",
+  "test_leakage_sample_count": 17
+}

@@ -1,0 +1,18 @@
+Copyright (c) 2026.
+
+This reproducibility package is released for scholarly review, reproducibility
+inspection, and non-commercial research use.
+
+The package includes source code, documentation, aggregate metrics, and
+paper-table generation artifacts. It does not grant rights to restricted
+internal datasets, real-user queries, private retrieval services, fine-tuned
+LoRA adapters, merged fine-tuned checkpoints, or other model weights that are
+not included in this repository.
+
+Third-party datasets and models remain subject to their own upstream licenses
+and terms, including STARD, CSAID, and the Qwen base models referenced in
+MODEL_ASSETS.md.
+
+If a permissive open-source license is required for a later public GitHub
+release, replace this file with the license approved by the project owner or
+institution.

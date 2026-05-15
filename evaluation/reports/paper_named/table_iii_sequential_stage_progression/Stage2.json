@@ -1,0 +1,60 @@
+{
+  "run_name": "Qwen_Reranker_Stage2_v1",
+  "reranker_model": "Qwen_Reranker_Stage2_v1",
+  "enable_lora": false,
+  "lora_path": "",
+  "settings": {
+    "rag_url": "LOCAL_RAG_SERVICE",
+    "top_k_embedding": 300,
+    "top_k_rerank": 30,
+    "metric_ks": [
+      10,
+      20,
+      30
+    ],
+    "max_query_chars": 384,
+    "max_doc_chars": 1280,
+    "score_batch_size": 128,
+    "max_model_len": 1536,
+    "gpu_memory_utilization": 0.8,
+    "instruction": "Given a legal status search query, retrieve relevant passages that answer the query."
+  },
+  "datasets": {
+    "STARD": {
+      "num_samples": 309,
+      "embedding_recall_miss": 6,
+      "embedding_recall_miss_rate": 0.019417475728155338,
+      "metrics": {
+        "MRR": 0.5310035523627756,
+        "NDCG": 0.49096722663771536,
+        "Recall@10": 0.5493644763378828,
+        "Recall@20": 0.560259837718681,
+        "Recall@30": 0.5632263965104827
+      }
+    },
+    "CSAID": {
+      "num_samples": 118,
+      "embedding_recall_miss": 0,
+      "embedding_recall_miss_rate": 0.0,
+      "metrics": {
+        "MRR": 0.8155603577213747,
+        "NDCG": 0.5894009205334734,
+        "Recall@10": 0.4672414200953583,
+        "Recall@20": 0.6042251118771558,
+        "Recall@30": 0.6640566562052105
+      }
+    },
+    "EVAL": {
+      "num_samples": 523,
+      "embedding_recall_miss": 7,
+      "embedding_recall_miss_rate": 0.01338432122370937,
+      "metrics": {
+        "MRR": 0.7123928906981994,
+        "NDCG": 0.7131552729390805,
+        "Recall@10": 0.7917825482357032,
+        "Recall@20": 0.8443927805782491,
+        "Recall@30": 0.8597210151225447
+      }
+    }
+  }
+}

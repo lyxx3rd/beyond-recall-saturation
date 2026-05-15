@@ -1,0 +1,68 @@
+{
+  "run_name": "1A_embedding_negatives_0p6b",
+  "reranker_model": "Qwen_Reranker_Stage1_v1",
+  "enable_lora": false,
+  "lora_path": "",
+  "settings": {
+    "rag_url": "LOCAL_RAG_SERVICE",
+    "top_k_embedding": 300,
+    "top_k_rerank": 30,
+    "metric_ks": [
+      10,
+      20,
+      30
+    ],
+    "max_query_chars": 384,
+    "max_doc_chars": 1280,
+    "score_batch_size": 128,
+    "max_model_len": 1536,
+    "gpu_memory_utilization": 0.8,
+    "instruction": "Given a legal status search query, retrieve relevant passages that answer the query.",
+    "shard_id": null,
+    "num_shards": 4
+  },
+  "datasets": {
+    "CSAID": {
+      "num_samples": 118,
+      "embedding_recall_miss": 0,
+      "embedding_recall_miss_rate": 0.0,
+      "metrics": {
+        "MRR": 0.8013118154693429,
+        "NDCG": 0.5602980848093568,
+        "Recall@10": 0.4278376976407884,
+        "Recall@20": 0.5610467506903201,
+        "Recall@30": 0.6436229938223956
+      }
+    },
+    "EVAL": {
+      "num_samples": 523,
+      "embedding_recall_miss": 7,
+      "embedding_recall_miss_rate": 0.01338432122370937,
+      "metrics": {
+        "MRR": 0.7056409349987366,
+        "NDCG": 0.7078551605729725,
+        "Recall@10": 0.7829234022828669,
+        "Recall@20": 0.8491410278695174,
+        "Recall@30": 0.8629874268497595
+      }
+    },
+    "STARD": {
+      "num_samples": 309,
+      "embedding_recall_miss": 6,
+      "embedding_recall_miss_rate": 0.019417475728155338,
+      "metrics": {
+        "MRR": 0.5568169662687081,
+        "NDCG": 0.5283942622636221,
+        "Recall@10": 0.6148773509685287,
+        "Recall@20": 0.6303573941184747,
+        "Recall@30": 0.6374771352187985
+      }
+    }
+  },
+  "shards": [
+    "Full_Rerun_3A_3B/ablation_1abcd_0p6b/reports/standard_eval/shards/1A_embedding_negatives_0p6b.shard0-of-4.json",
+    "Full_Rerun_3A_3B/ablation_1abcd_0p6b/reports/standard_eval/shards/1A_embedding_negatives_0p6b.shard1-of-4.json",
+    "Full_Rerun_3A_3B/ablation_1abcd_0p6b/reports/standard_eval/shards/1A_embedding_negatives_0p6b.shard2-of-4.json",
+    "Full_Rerun_3A_3B/ablation_1abcd_0p6b/reports/standard_eval/shards/1A_embedding_negatives_0p6b.shard3-of-4.json"
+  ]
+}

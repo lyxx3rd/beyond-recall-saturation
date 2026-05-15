@@ -1,0 +1,31 @@
+{
+  "experiment_id": "1B",
+  "name": "base_reranker_negatives",
+  "description": "0.6B single-stage reranker trained with negatives mined by the original Qwen3-Reranker-0.6B base model.",
+  "base_model": "Qwen3-Reranker-0.6B",
+  "mining_reranker_model": "Qwen3-Reranker-0.6B",
+  "train_split": "Full_Rerun_3A_3B/data/splits/train_positive_95.jsonl",
+  "dev_split": "Full_Rerun_3A_3B/data/splits/eval_positive_05.jsonl",
+  "outputs": {
+    "train_mined": "Full_Rerun_3A_3B/ablation_1abcd_0p6b/data/mined/1B_base_reranker_negatives/train_1B_base_reranker_mined.jsonl",
+    "dev_mined": "Full_Rerun_3A_3B/ablation_1abcd_0p6b/data/mined/1B_base_reranker_negatives/eval_1B_base_reranker_mined.jsonl",
+    "cache_dir": "Full_Rerun_3A_3B/ablation_1abcd_0p6b/cache/1B_base_reranker_mined_0p6b_base",
+    "output_dir": "Full_Rerun_3A_3B/ablation_1abcd_0p6b/output/1B_base_reranker_negatives_0p6b"
+  },
+  "settings": {
+    "top_k_embedding": 300,
+    "target_negatives": 12,
+    "max_doc_chars": 1280,
+    "max_model_len": 1536,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj"
+    ],
+    "num_train_epochs": 5,
+    "learning_rate": 1e-05,
+    "effective_train_batch_size": 64
+  }
+}
