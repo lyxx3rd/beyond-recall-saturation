@@ -3,26 +3,5 @@
   "stage2_win": 239,
   "base_win": 91,
   "tie": 80,
-  "invalid_or_unknown": 0,
-  "stage2_win_rate_all": 0.5829268292682926,
-  "stage2_win_rate_excluding_ties": 0.7242424242424242,
-  "tie_rate": 0.1951219512195122,
-  "non_tie_n": 330,
-  "sign_test": {
-    "null": "P(stage2 win | non-tie) = 0.5",
-    "two_sided_exact_p": 3.11129179132607e-15,
-    "stage2_win_rate_95ci_wilson": [
-      0.6736533274659574,
-      0.7696706920690556
-    ]
-  },
-  "side_bias_check": {
-    "A": 184,
-    "B": 146,
-    "Tie": 80
-  },
-  "stage2_assignment_check": {
-    "A": 197,
-    "B": 213
-  }
+  "stage2_win_rate_excluding_ties": 0.7242424242424242
 }

@@ -19,8 +19,7 @@ This manifest summarizes what is included in the public reproducibility package.
 - `requirements.txt` / `environment.yml`: observed software dependencies.
 - `LICENSE`: conservative release terms for the package materials.
 - `config.example.json`: sanitized model/service path template.
-- `evaluation/paper_tables.py`: paper-facing table generator for Tables II-V.
-- `online_ab_test/judge_prompt.md`: prompt used by the online A/B judge.
+- `evaluation/paper_tables.py`: paper-facing table generator for Tables II-IV and public columns of Table V.
 
 ## Included Materials
 
@@ -39,9 +38,7 @@ This manifest summarizes what is included in the public reproducibility package.
   excluded.
 - `evaluation/`: standard reranker evaluation code, standard-evaluation reports,
   paper-named report aliases, and paper table script.
-- `online_ab_test/`: retrieval/judge/statistical-analysis scripts plus aggregate
-  result JSONs and judge prompt. Raw real-user query and per-query judgment artifacts are
-  intentionally excluded.
+- `online_ab_test/`: aggregate results and assignment protocol.
 - `data/preprocessing/`: data split/build scripts.
 - `data/split_statistics/`: split and aggregate mining summary reports without
   raw query text.

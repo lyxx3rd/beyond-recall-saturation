@@ -86,8 +86,6 @@ or tqdm final progress lines. They are not energy measurements.
 | 4B Stage1 training | `reranker_4b_pipeline/logs/stage1_embedding_4b.log` | Swift DDP, 4 RTX 3090 GPUs | 15830.2 s / 4 h 23 m 50 s |
 | 4B Stage2 training | `reranker_4b_pipeline/logs/stage2_reranker_4b_pipeline.log` | Swift DDP, 4 RTX 3090 GPUs | 14046.5 s / 3 h 54 m 7 s |
 | Embedding tradeoff, reported embedding/search steps | `embedding_tradeoff/reports/test_summary.json` | four model/dataset runs | 812.6 s / 13.5 min summed report timings |
-| Online A/B retrieval and reranking | `online_ab_test/logs/online_ab_retrieval.log` | 410 queries, base and Stage2 reranking | approx. 7 m 50 s from progress log |
-| Online A/B judge | `online_ab_test/logs/qwen_flash_judge_full.log` | 410 query pairs | approx. 22 m 25 s from progress log |
 | 4B standard evaluation per model | `reranker_4b_pipeline/logs/4b_stage_standard_eval.log` | vLLM reranker scoring | approx. 31 m per 4B model from progress log |
 
 Notes:

@@ -49,16 +49,9 @@ Checked against `Beyond_Recall_Saturation.pdf`.
    `data/public_dataset_links.md` now include the public CSAID repository:
    `https://github.com/lyxx3rd/CSAID`.
 
-5. The package includes the online A/B judge script, aggregate statistics, and
-   `online_ab_test/judge_prompt.md`. The human calibration/review process is
-   described at a high level in `online_ab_test/ONLINE_AB_RELEASE_POLICY.md`,
-   including the paper's 20-sample pilot calibration count. Raw queries,
-   evidence lists, calibration examples, and per-query judge rationales remain
-   restricted.
+5. The public A/B materials are limited to aggregate win, loss and tie counts, the reported win rate, and the assignment protocol. Query-level data, retrieved evidence, evaluation code, statistical methods and the judge prompt are restricted.
 
-6. The paper Table V reports win rate and p-value only, while the package
-   aggregate JSON also contains Wilson CI and side-assignment checks. This is
-   not a contradiction; it is extra reproducibility information.
+6. The Table V export contains only counts and the reported win rate.
 
 7. The paper reports average positives per query as 1.90. `DATA.md` records it
    as a paper-facing value, but the package should include or generate the exact
@@ -76,7 +69,7 @@ Checked against `Beyond_Recall_Saturation.pdf`.
 
 ## Current Consistency Notes
 
-- Paper tables II-V match `evaluation/paper_tables.py` output from released
+- Tables II-IV and the public columns of Table V match `evaluation/paper_tables.py` output from released
   aggregate JSON artifacts.
 - The release boundary is consistent with the paper's industrial setting:
   internal training data, internal EVAL, real-user query/evidence artifacts, and

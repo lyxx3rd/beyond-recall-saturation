@@ -58,5 +58,3 @@ Aggregate result:
 | Ties | 80 |
 | Non-tie count | 330 |
 | Stage2 win rate excluding ties | 0.7242 |
-| Wilson 95% CI | [0.6737, 0.7697] |
-| Two-sided exact sign-test p-value | 3.111e-15 |

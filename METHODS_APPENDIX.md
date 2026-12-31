@@ -67,21 +67,7 @@ Dataset | Model | MRR | NDCG | R@10 | R@20 | R@30
 
 ## Online A/B Preference Test
 
-For each cleaned real-user query, the system creates a randomized anonymous
-pair:
-
-- System A: either 4B Base or 4B Stage2;
-- System B: the other system.
-
-The judge sees the query and two top-5 evidence lists, then outputs `A`, `B`, or
-`Tie`. The analysis maps the anonymous side back to the true model and reports:
-
-- Stage2 wins;
-- Base wins;
-- ties;
-- win rate excluding ties;
-- two-sided exact sign-test p-value under `P(Stage2 win | non-tie)=0.5`;
-- Wilson 95% confidence interval for the non-tie Stage2 win rate.
+The public A/B materials are limited to aggregate win, loss and tie counts, the reported win rate, and the assignment protocol. Query-level data, retrieved evidence, evaluation code, statistical methods and the judge prompt are restricted.
 
 ## Complexity
 

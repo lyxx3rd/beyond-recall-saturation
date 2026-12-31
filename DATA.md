@@ -10,7 +10,7 @@ This project uses the following data classes.
 | CSAID | Public | Public Chinese legal retrieval benchmark: `https://github.com/lyxx3rd/CSAID`. |
 | Internal training data | Restricted | Raw training examples and mined training/evaluation examples are not released. The package releases cleaning scripts, schema notes, and aggregate split/mining statistics only. |
 | Internal EVAL benchmark | Restricted | Industrial held-out benchmark. Raw EVAL queries, labels, and per-query retrieval results are not released; release aggregate metrics only. |
-| Real-user A/B queries | Restricted | Raw user queries, top-5 evidence lists, A/B pairs, and per-query judge rationales are not released by default. Release aggregate preference statistics and analysis code only. |
+| Real-user A/B queries | Restricted | Raw user queries, top-5 evidence lists, A/B pairs, and per-query judge rationales are not released by default. Only aggregate results and the assignment protocol are public. |
 
 ## Training Split Statistics
 
@@ -86,25 +86,4 @@ Known preprocessing choices to document in the paper/package:
 
 ## Online A/B Data Boundary
 
-The online A/B test uses 410 cleaned real-user queries. Because these queries and
-their retrieved evidence lists may contain private or sensitive information, this
-public package releases:
-
-- aggregate judgment summary;
-- sign-test and Wilson-confidence-interval code;
-- randomized A/B assignment protocol;
-- judge prompt and scoring criteria;
-
-This public package does not release:
-
-- raw exported user-query CSV;
-- full cleaned query JSONL;
-- per-query top-5 evidence lists;
-- per-query judge reasons.
-
-If a future per-query A/B artifact is approved for release, use a reduced schema
-such as
-`query_id`, `winner`, `confidence`, `stage2_side`, and `base_side`. Replace the
-query text with stable redacted identifiers such as `REDACTED_QUERY_001`, and
-remove free-text judge rationales because they may restate private query
-content.
+The public A/B materials are limited to aggregate win, loss and tie counts, the reported win rate, and the assignment protocol. Query-level data, retrieved evidence, evaluation code, statistical methods and the judge prompt are restricted.

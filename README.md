@@ -11,13 +11,14 @@ industrial assets.
 - Training, hard-negative mining, model-merge, and evaluation scripts.
 - Public benchmark links for STARD and CSAID.
 - Aggregate standard-evaluation reports used to regenerate paper Tables II-IV.
-- Aggregate online A/B preference statistics used to regenerate Table V.
+- Aggregate online A/B preference statistics for selected columns of Table V.
 - Embedding recall tradeoff reports and figures.
-- The online A/B judge prompt, randomization protocol, and statistical summary
-  code.
+- Randomized A/B assignment protocol.
 - Environment, runtime, and reproducibility checklist documentation.
 
 ## What Is Not Public
+
+A/B evaluation code, statistical methods and the judge prompt are restricted.
 
 The following assets are intentionally not released:
 
@@ -41,7 +42,7 @@ From the repository root:
 python evaluation/paper_tables.py
 ```
 
-This regenerates the paper-facing Tables II-V from released aggregate JSON
+This regenerates the Tables II-IV and the public columns of Table V from released aggregate JSON
 files. Full from-scratch replication of private-data results requires
 restricted data, retrieval services, and fine-tuned checkpoints that are not
 part of this public release.
@@ -100,7 +101,7 @@ boundaries.
 | `evaluation/` | Standard evaluation code, aggregate reports, paper aliases, and table script. |
 | `embedding_tradeoff/` | Embedding recall analysis scripts, reports, and figures. |
 | `reranker_training/` | Training, negative mining, ablation, Stage3, and 4B pipeline scripts. |
-| `online_ab_test/` | A/B retrieval/judge/statistical-analysis code, prompt, and aggregate outputs. |
+| `online_ab_test/` | Aggregate A/B results and assignment protocol. |
 | `data/` | Public dataset links, preprocessing scripts, and aggregate split statistics. |
 
 ## Reproducibility Boundary

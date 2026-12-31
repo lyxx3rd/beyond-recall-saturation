@@ -81,11 +81,10 @@ def print_metric_table(root: Path, title: str, rel_dir: Path, rows: tuple[str, .
 def print_ab_table(root: Path) -> None:
     path = root / "evaluation/reports/paper_named/table_v_online_ab/4B_Stage2_vs_4B_Base_summary.json"
     data = load_json(path)
-    ci_low, ci_high = data["sign_test"]["stage2_win_rate_95ci_wilson"]
 
     print("\n## Table V: Online A/B Preference")
-    print("Comparison | N | Stage2 wins | Base wins | Ties | Win rate excl. ties | p-value | Wilson 95% CI")
-    print("--- | ---: | ---: | ---: | ---: | ---: | ---: | ---")
+    print("Comparison | N | Stage2 wins | Base wins | Ties | Win rate excl. ties")
+    print("--- | ---: | ---: | ---: | ---: | ---:")
     print(
         "4B Stage2 vs 4B Base"
         f" | {data['total']}"
@@ -93,8 +92,6 @@ def print_ab_table(root: Path) -> None:
         f" | {data['base_win']}"
         f" | {data['tie']}"
         f" | {data['stage2_win_rate_excluding_ties']:.4f}"
-        f" | {data['sign_test']['two_sided_exact_p']:.3e}"
-        f" | [{ci_low:.4f}, {ci_high:.4f}]"
     )
 
 

@@ -35,9 +35,9 @@ artifacts from restricted industrial or private assets.
 | --- | --- | --- |
 | Specification of dependencies | Yes | `ENVIRONMENT.md`, `requirements.txt`, and `environment.yml` record the observed software environment. |
 | Training code | Yes | See `reranker_training/`. Private data/model paths are represented by placeholders or environment variables. |
-| Evaluation code | Yes | See `evaluation/`, `embedding_tradeoff/`, and `online_ab_test/scripts/`. |
+| Evaluation code | Partial | Standard evaluation and embedding tradeoff scripts only. |
 | Pretrained/fine-tuned models | Partial | Public Qwen base model links are provided in `MODEL_ASSETS.md`. Fine-tuned LoRA adapters and merged checkpoints are not released because they are commercial/internal assets derived from restricted data. |
-| README with result table and exact commands | Yes | `RUN_COMMANDS.md` maps results to commands and outputs. `python evaluation/paper_tables.py` regenerates Tables II-V from released aggregate reports. |
+| README with result table and exact commands | Yes | `RUN_COMMANDS.md` maps results to commands and outputs. `python evaluation/paper_tables.py` regenerates Tables II-IV and public columns of Table V from released aggregate reports. |
 
 ## Experimental Results
 
@@ -45,7 +45,7 @@ artifacts from restricted industrial or private assets.
 | --- | --- | --- |
 | Hyperparameter range, selection method, and final hyperparameters | Partial | Final selected/tuned configurations are in scripts and `PAPER_NAMING_MAP.md`. Do not imply that unreported internal candidate variants were never tried. |
 | Exact number of training/evaluation runs | Partial | Most large runs appear to be single-run due to compute cost. State this explicitly and list any repeated/ablation runs. |
-| Definition of measures/statistics | Yes | See `METHODS_APPENDIX.md`. |
-| Central tendency and variation | Partial | Standard metrics are single-run point estimates. Online A/B includes CI and exact sign test. State no multi-seed mean/std for costly 4B runs. |
+| Definition of measures/statistics | Partial | See `METHODS_APPENDIX.md` for standard metrics. |
+| Central tendency and variation | Partial | Standard metrics are single-run point estimates. A/B analysis is restricted. State no multi-seed mean/std for costly 4B runs. |
 | Average runtime or estimated energy cost | Partial | `ENVIRONMENT.md` includes recovered wall-clock runtimes. Energy consumption was not logged. |
 | Computing infrastructure | Yes | `ENVIRONMENT.md` includes software, CPU/RAM observed from the release machine, RTX 3090 GPU class, GPU memory, NVIDIA driver, system CUDA version, process/GPU-count notes, and recovered runtimes. |

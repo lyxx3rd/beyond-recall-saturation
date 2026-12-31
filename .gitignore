@@ -35,3 +35,10 @@ outputs/
 .env
 .env.*
 config.local.json
+
+# Keep private A/B artifacts outside the public package
+/online_ab_test/*
+!/online_ab_test/ONLINE_AB_RELEASE_POLICY.md
+!/online_ab_test/aggregate_results/
+/online_ab_test/aggregate_results/*
+!/online_ab_test/aggregate_results/judge_qwen36_flash_full_summary.json
